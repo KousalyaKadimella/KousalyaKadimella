@@ -43,7 +43,7 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 
 **Looking For:** New Grad Software Engineering — Full Stack / Backend / Cloud / AI/ML
 
-**Contact:** Kadimella.kousalya@gmail.com 
+**Contact:** Kadimella.K03@gmail.com 
 
 </div>
 
