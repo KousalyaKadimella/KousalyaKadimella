@@ -9,11 +9,11 @@
 <a href="https://www.linkedin.com/in/kousalyakadimella">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" />
 </a>
-<a href="mailto:Kadimella.kousalya@gmail.com">
+<a href="mailto:Kadimella.K03@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=C71610" />
 </a>
-<a href="https://github.com/KousalyaKadimella">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" />
+<a href="https://kousalyakadimella.github.io/">
+<img src="https://img.shields.io/badge/Portfolio-5B67D8?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=4C51BF" />
 </a>
 <a href="https://drive.google.com/file/d/15y1uUEiilx9pJOfB7oJo-26YDx0-IzCH/view?usp=sharing">
 <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white&labelColor=1A73E8" />
@@ -24,7 +24,7 @@
 <br>
 
 <p align="center">
-<strong>Open to New Grad SWE Positions</strong> · Full Stack | Backend | Cloud/DevOps | AI/ML · MSCS Grad @ CSU Dominguez Hills (GPA: 3.72)
+<strong>Open to Software Engineering and Production Support roles</strong> · MSCS @ CSU Dominguez Hills (GPA: 3.72)
 </p>
 
 ---
@@ -33,17 +33,15 @@
 
 <div align="left">
 
-I build scalable backend systems, full stack applications, and AI-powered tools. **MSCS** from California State University, Dominguez Hills (**GPA: 3.72**) | **Graduation:** December 2025
+I build full-stack web apps and work on production support. **MSCS** from California State University, Dominguez Hills (**GPA: 3.72**) | **Graduated:** December 2025 | **AWS Certified Cloud Practitioner**
 
-**Current:** Full Stack Developer at **Saayam For All** — shipping React features for volunteer workflows, standardizing i18n messages across 10 languages, contributing via GitHub PRs, CI/CD checks, and Netlify deployments.
+**Current:** Full Stack Developer (volunteer) and Team Lead at **Saayam For All**, an open-source nonprofit web app: React features, i18n across 32 language files, 20 merged pull requests.
 
-**Key Projects:** Clinic Copilot (multilingual AI triage with Gemma LLM + LangChain) · Brain Tumor Segmentation (PyTorch, Dice 0.7458 on 33K+ MRI slices) · Job Application Tracker (FastAPI + React + Docker) · CI/CD Pipeline (Jenkins + AWS, 90%+ JUnit coverage)
+**Key Projects:** Job Application Tracker ([live demo](https://jobtracker-kk.netlify.app): FastAPI + React, 14 automated tests) · Clinic Copilot (rule-based triage + Gemma via Ollama, English/Telugu/Korean) · Brain Tumor Segmentation (PyTorch, Dice 0.7458 on 33,755 MRI slices) · CI/CD with Maven & GitHub Actions
 
-**Previously:** Associate System Engineer at **IBM** — processed 1,500–2,000 daily telecom transactions for iD Mobile UK, cut P1 incident recovery from 45 min to under 10 min · STEM Math Instructor at **CSUDH** — improved section pass rates from 70% to 85%+
+**Previously:** Associate System Engineer at **IBM**, supporting iD Mobile UK's telecom middleware (IBM App Connect, IBM MQ, LogDNA; about 1,500–2,000 daily transactions) and handling P1 incidents with team runbooks · STEM Math Instructor at **CSUDH**
 
-**Looking For:** New Grad Software Engineering — Full Stack / Backend / Cloud / AI/ML
-
-**Contact:** Kadimella.K03@gmail.com 
+**Contact:** Kadimella.K03@gmail.com · [Portfolio](https://kousalyakadimella.github.io/)
 
 </div>
 
@@ -59,7 +57,6 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sql&logoColor=white" />
 </p>
 
@@ -67,7 +64,6 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 
 <p align="center">
 <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
 <img src="https://img.shields.io/badge/i18next-26A69A?style=for-the-badge&logo=i18next&logoColor=white" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
@@ -80,15 +76,14 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 <img src="https://img.shields.io/badge/SQLAlchemy-4285F4?style=for-the-badge" />
 <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" />
 <img src="https://img.shields.io/badge/IBM_App_Connect-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
-<img src="https://img.shields.io/badge/Microservices-FF6B6B?style=for-the-badge" />
 </p>
 
 ### AI & ML
 
 <p align="center">
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain-1C1C1C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemma_LLM-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemma_(Ollama)-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 <img src="https://img.shields.io/badge/U--Net-00897B?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Prompt_Engineering-9C27B0?style=for-the-badge" />
 </p>
@@ -96,7 +91,6 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 ### Databases & Messaging
 
 <p align="center">
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/IBM_MQ-052FAD?style=for-the-badge&logo=ibm&logoColor=white" />
 </p>
@@ -105,11 +99,9 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 
 <p align="center">
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
 <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
-<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
 </p>
 
 ### Tools
@@ -120,6 +112,8 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 <img src="https://img.shields.io/badge/LogDNA-000000?style=for-the-badge" />
 <img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+<img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
 </p>
 
 </div>
@@ -145,10 +139,10 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 <p align="center">
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain-1C1C1C?style=flat-square" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square" />
 <img src="https://img.shields.io/badge/Gemma_LLM-4285F4?style=flat-square&logo=google&logoColor=white" />
 </p>
-<p>Multilingual AI healthcare assistant in <strong>English, Telugu, and Korean</strong>. Rule-based triage engine across <strong>50+ symptom combinations</strong> and <strong>4 urgency levels</strong> — safety logic kept separate from the LLM. No external translation APIs needed.</p>
+<p>Streamlit triage assistant with patient explanations in <strong>English, Telugu, and Korean</strong>. Fixed rules decide the urgency (<strong>4 levels</strong>: emergency, urgent, routine, self-care); a local Gemma model via Ollama only drafts the staff summary, so safety decisions never depend on the LLM.</p>
 </td>
 
 <td width="50%">
@@ -161,10 +155,10 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 <p align="center">
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
 <img src="https://img.shields.io/badge/U--Net-00897B?style=flat-square" />
-<img src="https://img.shields.io/badge/DeepLabV3%2B_ASPP-0288D1?style=flat-square" />
+<img src="https://img.shields.io/badge/DeepLabv3-0288D1?style=flat-square" />
 <img src="https://img.shields.io/badge/NiBabel-7B1FA2?style=flat-square" />
 </p>
-<p>Medical image segmentation on <strong>33,755 MRI slices from 484 patients</strong>. DeepLabV3+ASPP beat U-Net baseline by <strong>3.2%</strong>, achieving <strong>Dice score 0.7458</strong>. FLAIR extraction, normalization, binary mask generation.</p>
+<p>Brain tumor segmentation on <strong>33,755 MRI slices</strong>. DeepLabv3 (ResNet-50) reached a <strong>Dice score of 0.7458</strong> vs <strong>0.7224</strong> for a U-Net baseline. FLAIR extraction, normalization, binary mask generation.</p>
 </td>
 
 </tr>
@@ -173,6 +167,9 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 <td width="50%">
 <h3 align="center">🗂️ Job Application Tracker</h3>
 <div align="center">
+<a href="https://jobtracker-kk.netlify.app" target="_blank">
+<img src="https://img.shields.io/badge/Live%20Demo-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+</a>
 <a href="https://github.com/KousalyaKadimella/Job_Tracker" target="_blank">
 <img src="https://img.shields.io/badge/View%20Project-5B67D8?style=for-the-badge&logo=github&logoColor=white" />
 </a>
@@ -182,13 +179,13 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLAlchemy-4285F4?style=flat-square" />
 <img src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
 </p>
-<p>Full-stack tracker for managing <strong>500+ job applications</strong> — add, update, delete with duplicate prevention. REST APIs via FastAPI + SQLAlchemy. React frontend + FastAPI backend fully <strong>Dockerized</strong>.</p>
+<p>Full-stack app to add, update and delete job applications by status, with duplicate prevention. FastAPI backend on <strong>Render</strong>, React frontend on <strong>Netlify</strong>, and <strong>14 automated tests</strong> run by GitHub Actions on every push.</p>
 </td>
 
 <td width="50%">
-<h3 align="center">⚙️ CI/CD Pipeline — Jenkins & AWS</h3>
+<h3 align="center">⚙️ CI/CD with Maven & GitHub Actions</h3>
 <div align="center">
 <a href="https://github.com/KousalyaKadimella/CI-CD-Pipeline" target="_blank">
 <img src="https://img.shields.io/badge/View%20Project-5B67D8?style=for-the-badge&logo=github&logoColor=white" />
@@ -196,12 +193,11 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 </div>
 <p align="center">
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
+<img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white" />
+<img src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
-<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS_EC2%2FS3-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
 </p>
-<p>Reduced environment-specific deployment issues by <strong>80%</strong>. JUnit test coverage <strong>above 90%</strong> with SonarQube quality gates catching bugs before production.</p>
+<p>Course project (CSUDH): a Java app built, style-checked and tested automatically with <strong>Maven</strong>, <strong>Checkstyle</strong> and <strong>JUnit</strong>, run by <strong>GitHub Actions</strong> on every push and pull request.</p>
 </td>
 
 </tr>
@@ -226,9 +222,10 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 </p>
 
 **Key Contributions:**
-- Built and shipped React features for volunteer assignment workflows — improving task routing, form usability, and UI consistency
-- Standardized **30+ user-facing messages across 10 languages**, making i18n messages consistent and easier to maintain across the app
-- Contributed via professional GitHub workflow: feature branches, PRs, code reviews, CI/CD checks, and Netlify test deployments
+- Built React features for volunteer workflows, including the notification bell count integrated with a backend API
+- Added and fixed i18n translations across **32 language files**; **20 merged pull requests**
+- Promoted to **Team Lead** (July 2026): filing issues and reviewing pull requests
+- Work through feature branches, pull requests, code review, GitHub Actions checks and Netlify preview deploys
 
 <br>
 
@@ -242,19 +239,18 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 <img src="https://img.shields.io/badge/LogDNA-000000?style=for-the-badge" />
 </p>
 
-**Key Achievements:**
-- Supported production telecom systems for **iD Mobile UK**, processing **1,500–2,000 daily transactions** using IBM App Connect, IBM MQ, REST APIs, and LogDNA
-- Reduced **P1 incident recovery time from 45 minutes to under 10 minutes** by automating MQ backup, trigger-queue reload, and JSON payload validation
-- Troubleshot failures across **15+ message flows** by tracing correlation IDs and coordinating with CMP, Syniverse, and SMS teams
-- Secured REST API integrations with Basic Auth and SSL — **zero production security incidents**
+**Key Work:**
+- Supported production telecom middleware for **iD Mobile UK** (about **1,500–2,000 daily transactions**) on IBM App Connect, IBM MQ and LogDNA
+- Handled **P1 incidents** on a real-time SMS notification platform with a **60-second processing target**, using team runbooks: integration-server restarts, failed-notification reprocessing with the CMP team, and verifying recovered notifications in LogDNA
+- Ran daily health checks on queue managers, integration servers and queue depths; traced transactions by correlation ID in LogDNA
+- Tested APIs with Postman and coordinated with the CMP team and SMS vendors during incidents
 
 <br>
 
 ### STEM Math Instructor | CSU Dominguez Hills
 **Sep 2023 – Oct 2024 | Carson, California**
 
-- Tutored **30+ students** in math and problem-solving with step-by-step explanations
-- Improved section **pass rate from 70% to 85%+** by redesigning practice sessions around guided problem solving
+- Tutored about **35 students** in math and problem-solving with step-by-step, example-driven explanations
 
 </div>
 
@@ -287,7 +283,7 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 
 <div align="center">
 
-**Open to New Grad positions — Full Stack / Backend / Cloud / AI/ML**
+**Open to Software Engineering and Production Support roles**
 
 <img src="https://img.shields.io/badge/Actively%20Seeking-New%20Opportunities-4CAF50?style=for-the-badge" />
 
@@ -296,7 +292,10 @@ I build scalable backend systems, full stack applications, and AI-powered tools.
 <a href="https://www.linkedin.com/in/kousalyakadimella">
 <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:Kadimella.kousalya@gmail.com">
+<a href="https://kousalyakadimella.github.io/">
+<img src="https://img.shields.io/badge/View%20Portfolio-5B67D8?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="mailto:Kadimella.K03@gmail.com">
 <img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
