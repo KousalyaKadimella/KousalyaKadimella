@@ -37,7 +37,7 @@ I build full-stack web apps and work on production support. **MSCS** from Califo
 
 **Current:** Full Stack Developer (volunteer) and Team Lead at **Saayam For All**, an open-source nonprofit web app: React features, i18n across 32 language files, 20 merged pull requests.
 
-**Key Projects:** Job Application Tracker ([live demo](https://jobtracker-kk.netlify.app): FastAPI + React, 14 automated tests) · Clinic Copilot (rule-based triage + Gemma via Ollama, English/Telugu/Korean) · Brain Tumor Segmentation (PyTorch, Dice 0.7458 on 33,755 MRI slices) · CI/CD with Maven & GitHub Actions
+**Key Projects:** Job Application Tracker ([live demo](https://jobtracker-kk.netlify.app): FastAPI + React, 14 automated tests) · Clinic Copilot ([live demo](https://kousalyak03-clinic-copilot-app-3yderz.streamlit.app/): Streamlit, rule-based triage in English/Telugu/Korean) · Brain Tumor Segmentation (PyTorch, Dice 0.7458 on 33,755 MRI slices) · CI/CD with Maven & GitHub Actions
 
 **Previously:** Associate System Engineer at **IBM**, supporting iD Mobile UK's telecom middleware (IBM App Connect, IBM MQ, LogDNA; about 1,500–2,000 daily transactions) and handling P1 incidents with team runbooks · STEM Math Instructor at **CSUDH**
 
@@ -132,6 +132,9 @@ I build full-stack web apps and work on production support. **MSCS** from Califo
 <td width="50%">
 <h3 align="center">🏥 Clinic Copilot</h3>
 <div align="center">
+<a href="https://kousalyak03-clinic-copilot-app-3yderz.streamlit.app/" target="_blank">
+<img src="https://img.shields.io/badge/Live%20Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</a>
 <a href="https://github.com/KousalyaKadimella/clinic-copilot" target="_blank">
 <img src="https://img.shields.io/badge/View%20Project-5B67D8?style=for-the-badge&logo=github&logoColor=white" />
 </a>
@@ -142,7 +145,7 @@ I build full-stack web apps and work on production support. **MSCS** from Califo
 <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square" />
 <img src="https://img.shields.io/badge/Gemma_LLM-4285F4?style=flat-square&logo=google&logoColor=white" />
 </p>
-<p>Streamlit triage assistant with patient explanations in <strong>English, Telugu, and Korean</strong>. Fixed rules decide the urgency (<strong>4 levels</strong>: emergency, urgent, routine, self-care); a local Gemma model via Ollama only drafts the staff summary, so safety decisions never depend on the LLM.</p>
+<p>Streamlit triage assistant with patient explanations in <strong>English, Telugu, and Korean</strong>. Fixed rules decide the urgency (<strong>4 levels</strong>: emergency, urgent, routine, self-care), so safety decisions never depend on an AI model. Gemma (via Ollama) was used locally for wording; it is turned off in the public demo.</p>
 </td>
 
 <td width="50%">
